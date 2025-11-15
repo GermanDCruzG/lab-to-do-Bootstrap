@@ -1,0 +1,157 @@
+
+.btn {
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.btn:hover {
+  background-color: #005fa3;
+}
+
+/* Encabezado */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+#titulo {
+  color: #2c3e50;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* Formulario */
+#fomulario-tarea {
+  display: flex;
+  margin-bottom: 20px;
+}
+#nueva-tarea {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+#nueva-tarea:focus {
+  outline: none;
+  border-color: #3498db;
+}
+/* Imagen */
+img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+/* Enlace */
+a {
+  color: #3498db;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.foto {
+ width: 300px;
+ height: auto;
+ margin-right: 20px;
+}
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+#formulario {
+    margin-bottom: 20px;
+}
+
+#lista {
+    list-style: none;
+    padding: 0;
+}
+
+#lista li {
+    background: #f0f0f0;
+    padding: 10px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button {
+    cursor: pointer;
+}
+
+.borrar {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+}
+
+.contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%
+    flex-grow: 1;
+}
+
+.contenedor img {
+    position: absolut;
+    left: 0;
+    height: 60px;
+    flex-grow: 1;
+}
+
+.contenedor h1 {
+    margin: 0 auto;
+    text-align: center;
+}
+.titulo {
+    text-align: center; 
+    flex-grow: 1; 
+    margin: 0;
+    border: 1px solid blue;
+}
+.imagen {
+    position: absolut;
+    margin-left: 0;
+    height: 60px;
+}
+.contenedor {
+    display: flex;
+    align-items: center;   
+    gap: 15px;             
+}
+
+#opciones_menu {
+    list-style: none;      
+    padding: 0;
+}
+
+#opciones_menu li {
+    display: inline-block;
+    margin: 0 10px;
+    list-style: none;      
+    padding: 0;
+}
+
+#pie_pagina {
+    background-color: #0077cc;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+#menu {
+    list-style: none;      
+    padding: 0;
+}
